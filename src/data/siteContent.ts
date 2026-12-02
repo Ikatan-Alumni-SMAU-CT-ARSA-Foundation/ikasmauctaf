@@ -82,19 +82,14 @@ export const STATS_ITEMS: StatItem[] = [
     detail: "Deli Serdang & Sukoharjo",
   },
   {
-    value: "11",
+    value: "14",
     label: "Angkatan Alumni",
     detail: "Tumbuh lintas generasi",
   },
   {
-    value: "300+",
+    value: "1000+",
     label: "Lulusan Aktif",
     detail: "Kampus ternama & profesional",
-  },
-  {
-    value: "142",
-    label: "Lulusan Unggulan",
-    detail: "Prestasi & beasiswa nasional",
   },
 ];
 
