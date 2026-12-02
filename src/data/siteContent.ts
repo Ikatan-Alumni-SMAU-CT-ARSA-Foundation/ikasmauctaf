@@ -91,6 +91,11 @@ export const STATS_ITEMS: StatItem[] = [
     label: "Lulusan Aktif",
     detail: "Kampus ternama & profesional",
   },
+  {
+    value: "1000+",
+    label: "Lulusan Unggulan",
+    detail: "Prestasi & beasiswa nasional",
+  },
 ];
 
 export const TIMELINE_ITEMS: TimelineItem[] = [
